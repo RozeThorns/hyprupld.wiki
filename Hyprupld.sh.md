@@ -1,5 +1,5 @@
 # Hyprupld.sh 
-Originally named Hyprupld.sh this script is what caused this repo to be made  
+This script is what caused this repo to be made  
 This will ask you for your image host key (From either e-z.gg or guns.lol)  
 Once setup it will take screenshots as expected but then send them off to guns and give you a link when responded to  
 You will get a notification when it has copied the link to your clipboard for you  
